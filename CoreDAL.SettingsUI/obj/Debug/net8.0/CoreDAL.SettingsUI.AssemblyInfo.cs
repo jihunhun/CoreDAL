@@ -14,11 +14,11 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyDescriptionAttribute(("Web-based configuration UI for CoreDAL - manage database connections through a br" +
     "owser interface with built-in encryption support."))]
-[assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.1+9d9edb48d5e35e13f27b56530713ae3da7b5befc")]
 [assembly: System.Reflection.AssemblyProductAttribute("CoreDAL.SettingsUI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CoreDAL.SettingsUI")]
-[assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
+[assembly: System.Reflection.AssemblyVersionAttribute("1.0.1.0")]
 
 // MSBuild WriteCodeFragment 클래스에서 생성되었습니다.
 

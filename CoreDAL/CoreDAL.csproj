@@ -7,7 +7,7 @@
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     <PackageId>CoreDAL</PackageId>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <Title>CoreDAL</Title>
     <Description>Stored Procedure focused DAL with built-in connection string encryption. Integrates DapperExtension and connection string security in a single package.</Description>
     <Authors>kjh</Authors>

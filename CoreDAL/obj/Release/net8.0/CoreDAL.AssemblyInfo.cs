@@ -14,11 +14,11 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyDescriptionAttribute("Stored Procedure focused DAL with built-in connection string encryption. Integrat" +
     "es DapperExtension and connection string security in a single package.")]
-[assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.1+9d9edb48d5e35e13f27b56530713ae3da7b5befc")]
 [assembly: System.Reflection.AssemblyProductAttribute("CoreDAL")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CoreDAL")]
-[assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
+[assembly: System.Reflection.AssemblyVersionAttribute("1.0.1.0")]
 
 // MSBuild WriteCodeFragment 클래스에서 생성되었습니다.
 

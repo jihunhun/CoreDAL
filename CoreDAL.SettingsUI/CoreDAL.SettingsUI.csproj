@@ -7,7 +7,7 @@
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     <PackageId>CoreDAL.SettingsUI</PackageId>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <Title>CoreDAL Settings UI</Title>
     <Description>Web-based configuration UI for CoreDAL - manage database connections through a browser interface with built-in encryption support.</Description>
     <Authors>kjh</Authors>

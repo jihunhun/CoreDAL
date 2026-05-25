@@ -12,3 +12,4 @@
 /Users/jihun/Dev/CoreDAL/CoreDAL/obj/Release/net8.0/CoreDAL.xml
 /Users/jihun/Dev/CoreDAL/CoreDAL/obj/Release/net8.0/CoreDAL.pdb
 /Users/jihun/Dev/CoreDAL/CoreDAL/obj/Release/net8.0/ref/CoreDAL.dll
+/Users/jihun/Dev/CoreDAL/CoreDAL/obj/Release/net8.0/CoreDAL.sourcelink.json

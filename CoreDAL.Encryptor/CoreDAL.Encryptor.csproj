@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>coredal-encrypt</AssemblyName>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>coredal-encrypt</ToolCommandName>
+    <PackageId>CoreDAL.Encryptor</PackageId>
+    <Version>1.0.1</Version>
+    <Title>CoreDAL Encryptor</Title>
+    <Description>CLI tool for encrypting CoreDAL connection strings. Generates ENC: prefixed values for use in appsettings.json.</Description>
+    <Authors>kjh</Authors>
+    <PackageTags>coredal;encryption;connection-string;cli;tool</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CoreDAL\CoreDAL.csproj" />
+  </ItemGroup>
+</Project>
