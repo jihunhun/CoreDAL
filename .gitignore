@@ -1,0 +1,21 @@
+# .NET 빌드 결과물
+bin/
+obj/
+
+# NuGet 패키지 (로컬 피드에 별도 관리)
+*.nupkg
+*.snupkg
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.userprefs
+
+# 로그
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
