@@ -183,7 +183,7 @@ var response = await _executor.ExecuteWithOutputAsync<UserResult, InsertUserPara
     new InsertUserParam { Name = "홍길동", Email = "hong@example.com" }
 );
 
-int newUserId = response.OutputParameters.GetValueOrDefault<int>("@NewUserId");
+int? newUserId = response.GetOutputValue<int>("@NewUserId");
 ```
 
 ### 페이징 프로시저
@@ -207,7 +207,7 @@ var result = await _executor.ExecutePagedAsync<UserResult, SearchUsersParam>(
     }
 );
 
-Console.WriteLine($"총 {result.TotalCount}건, {result.Data.Count()}건 반환");
+Console.WriteLine($"총 {result.TotalCount}건, {result.Items.Count()}건 반환");
 ```
 
 ### INSERT/UPDATE/DELETE (결과 없음)
@@ -248,23 +248,30 @@ var dataTable = await _executor.ExecuteAsync(
 
 ## 다중 DB 연결
 
-`appsettings.json`에 여러 연결을 등록하고 `[Procedure]`에 연결 이름을 지정합니다.
+`appsettings.json`에 여러 연결을 등록할 수 있습니다.
 
 ```json
 "CoreDAL": {
   "connections": [
-    { "name": "MSSQL",  "connectionString": "...", "databaseType": "SqlServer" },
-    { "name": "Oracle", "connectionString": "...", "databaseType": "Oracle" }
+    { "name": "Default", "connectionString": "...", "databaseType": "SqlServer" },
+    { "name": "Oracle",  "connectionString": "...", "databaseType": "Oracle" }
   ]
 }
 ```
 
+- `IProcedureExecutor`는 이름이 `Default`인 연결(없으면 목록의 첫 번째 연결)을 사용합니다.
+  `[Procedure]` 어트리뷰트로 연결을 선택하는 기능은 없습니다.
+- 각 연결은 이름을 키로 `DbConnectionFactory`에 등록되므로, 다른 DB가 필요하면 키로 주입받습니다.
+
 ```csharp
-[Procedure("usp_GetOrder", Connection = "Oracle")]
-public class GetOrderParam : ProcedureParameter
+public class OracleRepository
 {
-    [ProcedureParam("@OrderId")]
-    public int OrderId { get; set; }
+    private readonly DbConnectionFactory _oracle;
+
+    public OracleRepository([FromKeyedServices("Oracle")] DbConnectionFactory oracle)
+    {
+        _oracle = oracle;
+    }
 }
 ```
 
